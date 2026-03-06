@@ -1,0 +1,20 @@
+{
+  "id": "2bcc7020-e8cf-4bef-9c50-a650f626f81b",
+  "name": "LDA",
+  "kind": "lda",
+  "method": "LDA",
+  "emb_id": null,
+  "n_clusters": 6,
+  "n_noise": 0,
+  "created_at": "2026-03-06T14:04:54.014969+00:00",
+  "lda_params": {
+    "n_topics": 6,
+    "keep_n": 10000,
+    "no_below": 10,
+    "no_above": 0.95,
+    "passes": 10,
+    "iterations": 100,
+    "alpha": "auto",
+    "eta": "auto"
+  }
+}

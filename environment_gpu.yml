@@ -1,0 +1,27 @@
+name: youtopic
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1
+  - pip
+  - pip:
+    - sentence-transformers>=3.0
+    - transformers>=4.40
+    - huggingface-hub>=0.23
+    - streamlit>=1.36
+    - pandas>=2.0
+    - numpy>=1.24
+    - pyarrow>=14.0
+    - scikit-learn>=1.4
+    - umap-learn>=0.5
+    - hdbscan>=0.8.33
+    - fasttext-wheel>=0.9.2
+    - plotly>=5.20
+    - gensim>=4.3
+    - peft

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ed9d20f8-ca4e-49a4-b4d3-eaeb2b16fae2",
+    "name": "UMAP all-MiniLM-L6-v2",
+    "method": "UMAP",
+    "params": {
+      "n_neighbors": 15,
+      "min_dist": 0.1,
+      "metric": "cosine"
+    },
+    "emb_id": "f200c059-a5bb-41d2-b802-6b094ca31415",
+    "n_docs": 2219,
+    "created_at": "2026-03-06T12:10:49.895149+00:00"
+  }
+]
